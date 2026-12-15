@@ -1,0 +1,8 @@
+{
+  "version": "1.3.104",
+  "file": "PCUpdater-1.3.104.exe",
+  "sha256": "6b499082dc86f41bb47f9d6537f41c7d11a08081064c82c85b804d2c9683be6c",
+  "size": 1245801,
+  "notes": "Apps installed only for your account, like uv, now update instead of failing with an administrator error",
+  "published": "2026-12-15T15:18:59.6458056+00:00"
+}
